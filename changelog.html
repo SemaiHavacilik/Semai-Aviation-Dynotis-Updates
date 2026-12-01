@@ -5,6 +5,74 @@
     <!-- TÜRKÇE KISIM -->
 
     <div lang="tr">
+        <h2>Yenilikler - v3.7.7</h2>
+        <ul>
+            <li><b>🌟 Koaksiyel Test:</b> Ana menüye yeni Koaksiyel Test penceresi eklendi. SyncHub ile bağlanan iki Dynotis üzerinden çift rotorlu (R1/R2) sistemler canlı ölçülebilir, ortak veya bağımsız ESC ile sürülebilir, otomatik test edilip kaydedilebilir ve sonuçlar Analiz Panosu'nda incelenebilir. İki rotor birlikte ve güvenli şekilde durdurulur.</li>
+            <li><b>Test Değerlendirme:</b> Analiz Panosu'na plato tespiti, performans, kalite ve termal/titreşim değerlendirmesi sunan yeni sekme eklendi; sonuçlar Excel'e aktarılabilir.</li>
+            <li><b>Analiz Panosu Grafikleri:</b> Grafik kartları ekranı daha iyi kullanır; lejant, olay işaretleri ve grafik ayarları eklendi.</li>
+            <li><b>Rapor Karşılaştırma:</b> Test sonuçları için PDF karşılaştırma raporu eklendi.</li>
+            <li><b>Canlı Grafikler:</b> Zaman ekseni, bağlantı kopması gösterimi ve grafik ayarlarının hatırlanması iyileştirildi.</li>
+            <li><b>Bileşke Titreşim:</b> Tekli Dynotis'te bileşke titreşim ve bileşke RMS; canlı panelde, grafiklerde, kayıtlarda, Excel çıktısında ve Analiz Panosu'nda gösterilir.</li>
+            <li><b>Kayıt Öncesi Kontrol:</b> Kayıt başlatılırken eksik test ve ekipman bilgileri bildirilir; kullanıcı düzenleyebilir veya kayda devam edebilir.</li>
+            <li><b>Ekipman Alanları:</b> Örnek değerler yerine boş alanlar ve yer tutucular kullanılır; girilmeyen bilgiler kayda örnek değerle yazılmaz.</li>
+            <li><b>Güvenlik Uyarıları:</b> Donanım limitleri her durumda uygulanır; motoru durduran uyarılar öncelikli gösterilir, ön uyarılar testi kesmeden bildirilir. Titreşim ve yük kapasitesi korumaları genişletildi.</li>
+            <li><b>Dinamik Balanslama:</b> DBU 2.0 desteği eklendi; balans arayüzü ve sonuç metinleri iyileştirildi.</li>
+            <li><b>Profil:</b> Kullanıcı profilleri, yeni giriş ekranı ve "Oturumu açık tut" seçeneği eklendi.</li>
+            <li><b>Dokümanlar:</b> Dört dilli etkileşimli kullanıcı kılavuzu artık uygulama içinden, arama ve model/modül bazlı menüyle açılır.</li>
+            <li><b>Otomatik Test:</b> PWM profili ve garanti bilgilendirmesi eklendi.</li>
+            <li><b>Kablosuz Bağlantı:</b> Wi-Fi sinyal kalitesi izleme ve bağlantı uyarıları iyileştirildi.</li>
+            <li><b>Diğer:</b> Kalibrasyon ekranı iyileştirildi; varsayılan dışa aktarma klasörü <b>Belgeler\Dynotis-Tests</b> oldu.</li>
+        </ul>
+
+        <h3>Teknik Servis ve Geliştiriciler</h3>
+        <ul>
+            <li><b>.NET 10:</b> Uygulama .NET 10 LTS sürümüne taşındı.</li>
+            <li><b>gRPC API:</b> Uzaktan motor kilidi açma, arayüzdeki güvenlik kurallarını uygular; watchdog durumu doğru bildirilir; port çakışmasında uygulama kararlı kalır.</li>
+            <li><b>Kayıt Formatı:</b> Bileşke titreşim kolonları kaydın sonuna eklendi; mevcut kolonların adı ve sırası değişmedi. CSV kayıtlarında alan kayması önlendi.</li>
+            <li><b>Bağlantı:</b> Kablosuz ve In-Flight telemetri bağlantısının kararlılığı iyileştirildi.</li>
+            <li><b>Terminal:</b> Teknik Servis terminalinde sensör ve kalibrasyon verisi okuma düzeltildi.</li>
+            <li><b>Kararlılık ve Yerelleştirme:</b> Grafik performansı ve TR/EN/ES/HI dil desteği iyileştirildi.</li>
+        </ul>
+    </div>
+
+    <!-- İNGİLİZCE KISIM -->
+
+    <div lang="en">
+        <h2>Changelog - v3.7.7</h2>
+        <ul>
+            <li><b>🌟 Coaxial Test:</b> A new Coaxial Test window was added to the main menu. Dual-rotor (R1/R2) systems connected through SyncHub with two Dynotis units can be measured live, driven with shared or independent ESCs, tested automatically, recorded and reviewed in the Analysis Dashboard. Both rotors are stopped together and safely.</li>
+            <li><b>Test Evaluation:</b> New Analysis Dashboard tab with plateau detection and performance, quality and thermal/vibration assessment; results can be exported to Excel.</li>
+            <li><b>Analysis Dashboard Charts:</b> Chart cards make better use of the screen; added legends, event markers and chart settings.</li>
+            <li><b>Report Comparison:</b> Added PDF comparison reports for test results.</li>
+            <li><b>Live Charts:</b> Improved the time axis, connection-loss display and remembering chart settings.</li>
+            <li><b>Resultant Vibration:</b> Single Dynotis devices now show resultant vibration and resultant RMS in the live panel, charts, recordings, Excel export and Analysis Dashboard.</li>
+            <li><b>Pre-Recording Check:</b> Missing test and equipment information is reported when recording starts; users can edit it or continue recording.</li>
+            <li><b>Equipment Fields:</b> Sample values were replaced by empty fields with placeholders; information not entered is no longer saved with sample values.</li>
+            <li><b>Safety Alerts:</b> Hardware limits are always enforced; alerts that stop the motor are shown first, and pre-warnings are shown without interrupting the test. Vibration and load capacity protection were extended.</li>
+            <li><b>Dynamic Balancing:</b> Added DBU 2.0 support; improved the balancing interface and result texts.</li>
+            <li><b>Profile:</b> Added user profiles, a new sign-in screen and a "Keep me signed in" option.</li>
+            <li><b>Documents:</b> The interactive four-language user manual now opens inside the application with search and a model/module-based menu.</li>
+            <li><b>Automated Test:</b> Added a PWM profile and warranty information.</li>
+            <li><b>Wireless Connectivity:</b> Improved Wi-Fi signal quality monitoring and connection alerts.</li>
+            <li><b>Other:</b> Improved the calibration screen; the default export folder is now <b>Documents\Dynotis-Tests</b>.</li>
+        </ul>
+
+        <h3>Technical Service &amp; Developers</h3>
+        <ul>
+            <li><b>.NET 10:</b> The application was migrated to .NET 10 LTS.</li>
+            <li><b>gRPC API:</b> Remote motor unlock applies the same safety rules as the UI; watchdog status is reported correctly; the application stays stable on port conflicts.</li>
+            <li><b>Recording Format:</b> Resultant vibration columns were appended to recordings; existing column names and order are unchanged. Prevented field shifting in CSV records.</li>
+            <li><b>Connectivity:</b> Improved the stability of wireless and In-Flight telemetry connections.</li>
+            <li><b>Terminal:</b> Fixed sensor and calibration data reading in the Technical Service terminal.</li>
+            <li><b>Reliability &amp; Localization:</b> Improved chart performance and TR/EN/ES/HI language support.</li>
+        </ul>
+    </div>
+
+
+
+    <!-- TÜRKÇE KISIM -->
+
+    <div lang="tr">
         <h2>Yenilikler - v3.7.6</h2>
         <ul>
             <li><b>Cihaz Tarama İlerlemesi:</b> Cihaz arama işlemine yüzdelik ilerleme göstergesi eklendi.</li>
